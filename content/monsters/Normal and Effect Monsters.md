@@ -24,3 +24,7 @@ Check out the other type of monsters if you haven't yet
 [[XYZ monsters]]
 [[Synchro Monsters]]
 [[Ritual Monsters]]
+Another example of a normal monster and one of the more iconic monsters known in Yu-Gi-Oh
+![[BlueEyesWhiteDragon-DPKB-EN-SR-1E.webp]]
+Also check out the rulebook if you like to learn how to play below
+![[Rulebook_v9_en.pdf]]
