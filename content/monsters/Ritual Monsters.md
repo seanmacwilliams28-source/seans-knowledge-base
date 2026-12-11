@@ -1,3 +1,8 @@
+---
+Title: Ritual Monsters
+Date: 2026-11-08
+---
+
 One of the type of Monsters that you can run in the Main deck
 # How to Summon
 * In order to do a ritual summon usually Ritual Spell card is needed that requires you to Tribute either monsters from your hand or field that equals the level of the monster or exceed the level of the monster. 

@@ -1,3 +1,8 @@
+---
+Title: Fusion monsters
+date: 2026-11-08
+---
+
 one of the type of monsters that can be in the Extra deck
 # How to Summon
 * Most fusions require at least two monsters or more that are listed on the card to summon it and typically a spell card to enact this fusion
@@ -14,7 +19,7 @@ one of the type of monsters that can be in the Extra deck
 
 Here is an example of one of these fusions.
 
-![[images.jpg]]
+![[Five-Headed Dragon image.jpg]]
 
 Check out the other type of monsters if you haven't yet
 [[Normal and Effect Monsters]]

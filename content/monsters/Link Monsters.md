@@ -1,3 +1,8 @@
+---
+Title: Link Monsters
+date: 2026-11-08
+---
+
 Another type of monster you can run in your Extra deck
 
 # How to Summon
@@ -18,7 +23,7 @@ Another type of monster you can run in your Extra deck
 * There were even some decks that could essentially spam the board enough and position the link summons to pretty much make it to the other extra deck zone and lock the opponent out of the extra deck zone which would severely weaken the opponents board state on their turn.
 
 Here is an example of a Link Monster
-![[BunnyGirlIP.png]]
+![[Ip Masquerena image.png]]
 
 Check out the other type of monsters if you haven't yet
 [[Fusions]]

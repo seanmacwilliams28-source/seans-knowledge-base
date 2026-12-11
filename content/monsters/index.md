@@ -6,7 +6,8 @@ Spells are another major key component to building a good deck in Yu-Gi-Oh [[spe
 Traps are also another key component to building a good deck in Yu-Gi-Oh
 [[traps/index|Different trap cards of Yu-Gi-Oh]]
 If you want to learn how to play the game you can check out the rulebook here
-[[Rulebook_v9_en.pdf]]
+[[Rulebook_v9_en.pdf]] or check out [[Guide to learning the game|Guide to learning the game]]
+
 
 
 ## Different type of monsters

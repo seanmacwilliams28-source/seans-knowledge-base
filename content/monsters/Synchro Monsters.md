@@ -1,3 +1,8 @@
+---
+Title: Synchro Monsters
+date: 2026-11-08
+---
+
 One of the type of Monsters you can run in your Extra deck
 
 # How to Summon
@@ -17,7 +22,7 @@ One of the type of Monsters you can run in your Extra deck
 
 
 Here is an example of a Synchro Monster
-![[images 1.jpg]]
+![[Colossal fighter image.jpg]]
 
 Check out the other type of monsters if you haven't yet
 [[Ritual Monsters]]

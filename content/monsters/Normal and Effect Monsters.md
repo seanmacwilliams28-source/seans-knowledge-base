@@ -1,3 +1,8 @@
+---
+Title: Normal & Effect Monsters
+date: 2026-11-08
+---
+
 Another type of monster that can be ran in the main deck
 
 # How to Summon
@@ -14,9 +19,9 @@ Another type of monster that can be ran in the main deck
 * There are also some effect monsters that you don't even summon you instead keep them in your hand and wait to use them against a card your opponent activates or summons, these are typically referred as hand traps, even though they are effect monsters. 
 
 Here is an example of a normal monster, an effect monster, and then a monster that would typically used as a hand trap.
-![[images (1).jpg]]
-![[136830_in_1000x1000.jpg]]
-![[661270_in_1000x1000.jpg]]
+![[Dark magician image.jpg]]
+![[Judgment Dragon Image.jpg]]
+![[Effect Veiler Image.jpg]]
 
 Check out the other type of monsters if you haven't yet
 [[Link Monsters]]

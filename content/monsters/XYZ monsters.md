@@ -1,3 +1,8 @@
+---
+Title: XYZ monsters
+date: 2026-11-08
+---
+
 Another type of Monster you can run in your Extra deck
 
 # How to Summon
@@ -14,7 +19,7 @@ Another type of Monster you can run in your Extra deck
 * Most Xyz monsters have effects and usually the way to activate these effects is by detaching one of the materials that it has underneath it and sending that material to the graveyard. 
 
 Here is an example of an Xyz monster
-![[8du7ppptq5k21.jpg]]
+![[Number 39 Utopia image.jpg]]
 
 Check out the other type of monsters if you haven't yet
 [[Synchro Monsters]]
