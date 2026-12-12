@@ -11,6 +11,14 @@ Above is general rulebook over the basics of the game you can check out or you c
 [[Summonings]]
 [[Spell Speed]]
 
+## Related Content
+Feel free to check these out as well
+[[traps/index|Different trap cards of Yu-Gi-Oh]]
+[[monsters/index|Different type of monsters in Yu-Gi-Oh]]
+[[spells/index|Different spell cards of Yu-Gi-Oh]]
+[[Guide to learning the game|Guide to learning the game]]
+
+
 
 
 
