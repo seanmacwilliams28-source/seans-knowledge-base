@@ -14,3 +14,9 @@ Normal summons can only happen once a turn unless a certain card allows you to d
 ### Special Summoning
 Special summons can happen as many times as you can pull it off and the 1st one will not use your normal summon however there is several different types of special summons you can check out out to a majority of the special summons through these pages [[Ritual Monsters]], [[XYZ monsters]], [[Synchro Monsters]], [[Link Monsters]], and [[Fusions]]. Other special summons can happen through a monsters own effect or another monsters effect, or it can happen through spell or trap cards. 
 
+Check out the these other pages if you haven't yet
+[[Spell Speed]]
+[[Priority]]
+[[Phases]]
+[[Chain Links]]
+[[Guide to learning the game]]

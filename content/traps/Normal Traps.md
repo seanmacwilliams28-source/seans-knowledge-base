@@ -17,3 +17,7 @@ Normal traps were released at very initial release of the game
 
 Here is an example of a normal trap card
 ![[Infinite Impermanence image.jpg]]
+
+Check out the other type of traps if you haven't
+[[Continuous Traps]]
+[[Counter Traps]]

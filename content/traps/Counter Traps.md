@@ -19,3 +19,7 @@ Counter traps were released at the start of the game
 
 Here is an example of one of the first Counter trap cards introduced in the game
 ![[Solemn judgment image.jpg]]
+
+Check out the other types of traps if you haven't
+[[Continuous Traps]]
+[[Normal Traps]]

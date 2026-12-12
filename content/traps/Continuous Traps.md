@@ -18,3 +18,7 @@ Continuous trap cards have been around since the first release of the game.
 
 This an example of a continuous trap card
 ![[Curse of darkness image.jpg]]
+
+check out the other types of traps if you haven't
+[[Counter Traps]]
+[[Normal Traps]]
